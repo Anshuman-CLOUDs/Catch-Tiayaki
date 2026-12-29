@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cx68s686o1rxu"
+path="res://.godot/imported/Miss - Sound Effect.mp3-22d8d4575a4b0bcc61b24caac655d514.mp3str"
+
+[deps]
+
+source_file="res://Miss - Sound Effect.mp3"
+dest_files=["res://.godot/imported/Miss - Sound Effect.mp3-22d8d4575a4b0bcc61b24caac655d514.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

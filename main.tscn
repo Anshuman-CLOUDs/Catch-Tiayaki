@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://qnu7u8pu4bqo"]
+
+[ext_resource type="Script" uid="uid://daw40uergwvom" path="res://player.gd" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://dl13v137c0hq8" path="res://main.gd" id="1_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://bd31fhdsladam" path="res://download (1).png" id="1_ig7tw"]
+[ext_resource type="Texture2D" uid="uid://debwsnjmv6gqd" path="res://gamebg.jpg" id="2_lquwl"]
+[ext_resource type="Script" uid="uid://b4m8bm7yvniws" path="res://label.gd" id="4_lquwl"]
+[ext_resource type="AudioStream" uid="uid://cxvqmo2kha6fc" path="res://Anxmus - Music From West Nepal 2.0.mp3" id="6_5vw27"]
+[ext_resource type="AudioStream" uid="uid://dsbrijo5poslw" path="res://yess.mp3" id="7_kek77"]
+[ext_resource type="AudioStream" uid="uid://cx68s686o1rxu" path="res://Miss - Sound Effect.mp3" id="8_4c57u"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_7dm0k"]
+radius = 70.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_2i1jr"]
+font_size = 33
+font_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_5vw27"]
+font_size = 30
+font_color = Color(0, 0, 0, 1)
+
+[node name="Node" type="Node" unique_id=1969263063]
+script = ExtResource("1_1bvp3")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1441694428]
+position = Vector2(609.5, 383.25)
+scale = Vector2(1.9625001, 2.4736109)
+texture = ExtResource("2_lquwl")
+
+[node name="player" type="CharacterBody2D" parent="." unique_id=1570554832]
+position = Vector2(491, 667)
+script = ExtResource("1_0xm2m")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="player" unique_id=579946439]
+position = Vector2(-5.9999886, -10)
+scale = Vector2(1.2990192, 1.5989583)
+texture = ExtResource("1_ig7tw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="player" unique_id=516898835]
+position = Vector2(11, 11)
+shape = SubResource("CircleShape2D_7dm0k")
+
+[node name="Timer" type="Timer" parent="." unique_id=617365691]
+wait_time = 1.6999999999999995
+autostart = true
+
+[node name="Label" type="Label" parent="." unique_id=1325103544]
+offset_left = 882.0
+offset_top = 12.0
+offset_right = 1060.0
+offset_bottom = 103.0
+text = "Score: 0"
+label_settings = SubResource("LabelSettings_2i1jr")
+script = ExtResource("4_lquwl")
+
+[node name="BGM" type="AudioStreamPlayer2D" parent="." unique_id=1842169756]
+stream = ExtResource("6_5vw27")
+volume_db = -8.982
+autoplay = true
+
+[node name="CatchSFX" type="AudioStreamPlayer2D" parent="." unique_id=1657259916]
+stream = ExtResource("7_kek77")
+volume_db = -7.564
+
+[node name="MissSFX" type="AudioStreamPlayer2D" parent="." unique_id=1355189620]
+stream = ExtResource("8_4c57u")
+volume_db = 1.781
+
+[node name="TimeLabel" type="Label" parent="." unique_id=480409218]
+offset_left = 887.0
+offset_top = 60.0
+offset_right = 1006.0
+offset_bottom = 102.0
+text = "Time: 0s"
+label_settings = SubResource("LabelSettings_5vw27")
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

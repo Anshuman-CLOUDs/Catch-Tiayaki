@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://3uyw8eetghvm"]
+
+[ext_resource type="Script" uid="uid://c0fpoklmckvpu" path="res://taiyaki.gd" id="1_tj7v3"]
+[ext_resource type="Texture2D" uid="uid://6ath7tipy585" path="res://fish-nobg.png" id="2_o05co"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_18au5"]
+size = Vector2(295.11636, 184.35486)
+
+[node name="Taiyaki" type="Area2D" unique_id=1831645893]
+script = ExtResource("1_tj7v3")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=320200234]
+position = Vector2(-2.4999895, -1.4999993)
+scale = Vector2(0.4583332, 0.31944448)
+texture = ExtResource("2_o05co")
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1578942818]
+position = Vector2(2.2965202, -5.2096796)
+scale = Vector2(0.45833305, 0.31944445)
+shape = SubResource("RectangleShape2D_18au5")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
