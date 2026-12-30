@@ -1,5 +1,9 @@
 extends Node
 
+const MIN_SPAWN_TIME: float = 0.4
+const SPAWN_STEP: float = 0.15
+const PLAYER_SPEED_STEP: float = 120.0
+
 var score: int = 0
 var lives: int = 4
 var time_survived: float = 0.0
@@ -32,6 +36,10 @@ func update_score() -> void:
 	score += 1
 	$Label.text = "Score: " + str(score)
 	$CatchSFX.play()
+
+	if score % 5 == 0:
+		$Timer.wait_time = max(MIN_SPAWN_TIME, $Timer.wait_time - SPAWN_STEP)
+		$player.increase_speed(PLAYER_SPEED_STEP)
 
 	if score >= 10 and not frog_unlocked:
 		frog_unlocked = true
