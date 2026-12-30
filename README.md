@@ -1,6 +1,6 @@
 # Catch Taiyaki
 
-- A game made with godot_mono engine which uses GDscript programing language. In this game user controls a cat and catch falling tiayaki (fish) and dodges a green from to protect their life. 
+- A game made with godot_mono engine which uses GDscript programing language. In this game user controls a cat and catch falling tiayaki (fish) and dodges a green frog to protect their life. 
 
 ## Features
 
