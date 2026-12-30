@@ -5,9 +5,10 @@
 [ext_resource type="Texture2D" uid="uid://bd31fhdsladam" path="res://download (1).png" id="1_ig7tw"]
 [ext_resource type="Texture2D" uid="uid://debwsnjmv6gqd" path="res://gamebg.jpg" id="2_lquwl"]
 [ext_resource type="Script" uid="uid://b4m8bm7yvniws" path="res://label.gd" id="4_lquwl"]
-[ext_resource type="AudioStream" uid="uid://cxvqmo2kha6fc" path="res://Anxmus - Music From West Nepal 2.0.mp3" id="6_5vw27"]
+[ext_resource type="AudioStream" uid="uid://4j47irq2xm3" path="res://backgroundmc.mp3" id="6_kek77"]
 [ext_resource type="AudioStream" uid="uid://dsbrijo5poslw" path="res://yess.mp3" id="7_kek77"]
 [ext_resource type="AudioStream" uid="uid://cx68s686o1rxu" path="res://Miss - Sound Effect.mp3" id="8_4c57u"]
+[ext_resource type="Texture2D" uid="uid://csp2f4tsm3f5b" path="res://restartIcon.png" id="9_kek77"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_7dm0k"]
 radius = 70.0
@@ -19,6 +20,10 @@ font_color = Color(0, 0, 0, 1)
 [sub_resource type="LabelSettings" id="LabelSettings_5vw27"]
 font_size = 30
 font_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_kek77"]
+font_size = 36
+font_color = Color(0.011764706, 0.011764706, 0.011764706, 1)
 
 [node name="Node" type="Node" unique_id=1969263063]
 script = ExtResource("1_1bvp3")
@@ -56,13 +61,13 @@ label_settings = SubResource("LabelSettings_2i1jr")
 script = ExtResource("4_lquwl")
 
 [node name="BGM" type="AudioStreamPlayer2D" parent="." unique_id=1842169756]
-stream = ExtResource("6_5vw27")
-volume_db = -8.982
+stream = ExtResource("6_kek77")
+volume_db = -14.182
 autoplay = true
 
 [node name="CatchSFX" type="AudioStreamPlayer2D" parent="." unique_id=1657259916]
 stream = ExtResource("7_kek77")
-volume_db = -7.564
+volume_db = -15.6
 
 [node name="MissSFX" type="AudioStreamPlayer2D" parent="." unique_id=1355189620]
 stream = ExtResource("8_4c57u")
@@ -76,4 +81,21 @@ offset_bottom = 102.0
 text = "Time: 0s"
 label_settings = SubResource("LabelSettings_5vw27")
 
+[node name="LivesLabel" type="Label" parent="." unique_id=2105030431]
+offset_left = 890.0
+offset_top = 107.0
+offset_right = 983.0
+offset_bottom = 136.0
+text = "Lives: 4"
+label_settings = SubResource("LabelSettings_kek77")
+
+[node name="RestartButton" type="Button" parent="." unique_id=1120085057]
+visible = false
+offset_left = 975.0
+offset_top = 161.0
+offset_right = 1131.0
+offset_bottom = 317.0
+icon = ExtResource("9_kek77")
+
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="pressed" from="RestartButton" to="." method="_on_restart_button_pressed"]

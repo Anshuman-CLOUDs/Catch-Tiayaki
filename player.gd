@@ -9,5 +9,6 @@ func _physics_process(delta: float) -> void:
 	else:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
 		
-		
 	move_and_slide()
+	var screen_width = get_viewport_rect().size.x
+	position.x = clamp(position.x, 50, screen_width - 50)
