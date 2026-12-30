@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://d03ge1jbagx26"]
+
+[ext_resource type="Script" uid="uid://bo3212ge8o0ct" path="res://frog.gd" id="1_6ekd3"]
+[ext_resource type="Texture2D" uid="uid://dwmon4xtpotat" path="res://frog (1).png" id="1_whe2r"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_whe2r"]
+radius = 50.0
+
+[node name="frog" type="Area2D" unique_id=1491174648]
+script = ExtResource("1_6ekd3")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=295113162]
+position = Vector2(-1.0000038, 1)
+scale = Vector2(0.07498202, 0.067310005)
+texture = ExtResource("1_whe2r")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1292904976]
+position = Vector2(4, -2)
+shape = SubResource("CircleShape2D_whe2r")
