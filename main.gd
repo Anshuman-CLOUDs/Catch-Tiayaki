@@ -45,6 +45,7 @@ func _process(delta: float) -> void:
 		return
 	time_survived += delta
 	var total_seconds := int(time_survived)
+	@warning_ignore("integer_division")
 	var minutes := total_seconds / 60
 	var seconds := total_seconds % 60
 	$TimeLabel.text = "Time: %02d:%02d" % [minutes, seconds]
