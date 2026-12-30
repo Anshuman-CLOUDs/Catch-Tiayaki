@@ -10,6 +10,7 @@
 [ext_resource type="AudioStream" uid="uid://cx68s686o1rxu" path="res://Miss - Sound Effect.mp3" id="8_4c57u"]
 [ext_resource type="Texture2D" uid="uid://csp2f4tsm3f5b" path="res://restartIcon.png" id="9_kek77"]
 [ext_resource type="AudioStream" uid="uid://cr6f01vurhtrr" path="res://gameover.mp3" id="10_4c57u"]
+[ext_resource type="AudioStream" uid="uid://kgs8xyfit8kx" path="res://frogTouch.mp3" id="11_efxa6"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_7dm0k"]
 radius = 70.0
@@ -103,6 +104,9 @@ wait_time = 5.0
 
 [node name="GameOverSFX" type="AudioStreamPlayer2D" parent="." unique_id=314440479]
 stream = ExtResource("10_4c57u")
+
+[node name="FrogSFX" type="AudioStreamPlayer2D" parent="." unique_id=252907132]
+stream = ExtResource("11_efxa6")
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
 [connection signal="pressed" from="RestartButton" to="." method="_on_restart_button_pressed"]

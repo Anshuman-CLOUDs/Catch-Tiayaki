@@ -53,6 +53,9 @@ func fish_missed() -> void:
 	_lose_life(true)
 
 func frog_hit() -> void:
+	if is_game_over:
+		return
+	$FrogSFX.play()
 	_lose_life(false)
 
 func game_over() -> void:
