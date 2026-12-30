@@ -57,6 +57,8 @@ func frog_hit() -> void:
 
 func game_over() -> void:
 	is_game_over = true
+	$BGM.stop()
+	$GameOverSFX.play()
 	$RestartButton.show()
 	$Timer.stop()
 	$FrogTimer.stop()
