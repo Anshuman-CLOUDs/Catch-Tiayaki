@@ -10,3 +10,9 @@
 * **Frog difficulty**: After reaching 10 points frogs start comming, which takes one life after colliding with it. Frog drop rate is 5 seconds
 * **Game over & restart**: Default life count is 4 lifes when all the lifes are one games over sound comes and a restart botton becomes visible
 * **Audio and SFX** Includes `BGM`, `CatchSFX`, `MissSFX`, `FrogSFX`, and `GameOverSFX`.
+
+## AI Usage
+
+* **Assistant**: Gemini
+* **How it was used**: Guidance on GDScript implementation (scaling taiyaki spawn rate and player speed, frog hazard logic, and audio/state transitions).
+* **Development**: All game scenes, asset integration, testing, and final code edits were built and verified manually in Godot 4.
