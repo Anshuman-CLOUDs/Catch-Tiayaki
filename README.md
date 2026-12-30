@@ -4,11 +4,12 @@ A 2D arcade catching-and-dodging game built in **Godot 4.x** for **Hack Club**, 
 
 ## Features
 
-* **Player Movement & Bounds**: Smooth horizontal `CharacterBody2D` movement clamped to the viewport edges so the cat stays on screen.
+* **Player Movement & Scaling**: Smooth horizontal `CharacterBody2D` movement clamped to the viewport edges, with speed scaling every 5 points (up to `1800.0`) to keep up with faster drops.
+* **Dynamic Spawn Rate**: Taiyaki spawn rate speeds up by `0.15s` every 5 points (down to a minimum of `0.4s`) for escalating difficulty.
 * **Scoring & Survival Timer**: Tracks score, elapsed survival time (`MM:SS`), and a 4-life system.
 * **Frog Hazard (Score 10+)**: Once you reach a score of 10, a `FrogTimer` unlocks and drops falling `Frog` hazards every 5 seconds—colliding with a frog costs 1 life, while missing one does not.
 * **Game Over & Restart**: Stops background music (`BGM`), plays `GameOverSFX`, halts spawn timers, and displays a `RestartButton` that reloads the current scene.
-* **Audio Feedback**: * **Audio Feedback**: Includes `BGM`, `CatchSFX`, `MissSFX`, `FrogSFX`, and `GameOverSFX`.
+* **Audio Feedback**: Includes `BGM`, `CatchSFX`, `MissSFX`, `FrogSFX`, and `GameOverSFX`.
 
 ## Project Structure
 
