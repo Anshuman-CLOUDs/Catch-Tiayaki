@@ -34,7 +34,7 @@ This project started from a basic Godot 4 "catch the falling object" tutorial, w
 * **How AI Was Used**:
   * Conceptual guidance and debugging hints for GDScript logic (dynamic spawn rate/speed scaling, `FrogTimer` unlock condition at score 10, and scene reload/audio transitions).
   * Troubleshooting the Godot 4 Web export (identifying why the `.NET`/`mono` build lacked Web templates and fixing local `file://` fetch errors).
-  * Drafting documentation (`README.md` structure and the itch.io game description).
+  * Drafting documentation (`README.md` structure and the itch.io game description) I used ai for the structure but the content is written by me.
 * **What I Did Manually**:
   * Assembled and configured all Godot scenes (`main.tscn`, `player.tscn`, `taiyaki.tscn`, `frog.tscn`), nodes, collision shapes, and inspector properties.
   * Sourced and integrated all art and audio assets (`BGM`, `CatchSFX`, `MissSFX`, `FrogSFX`, `GameOverSFX`).
